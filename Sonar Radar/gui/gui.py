@@ -41,7 +41,7 @@ current_dist = 0
 
 # ---- Update function ----
 def update_radar():
-    global data_points, current_angle, current_dist
+    global current_angle, current_dist
 
     latest_angle = None
     latest_dist = None
